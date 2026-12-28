@@ -244,3 +244,9 @@ features:
       - economy
       - building_protection
 ```
+
+---
+
+## 🙏 Crediti
+
+Questo progetto è stato creato con il supporto di **Antigravity** (Google DeepMind).
